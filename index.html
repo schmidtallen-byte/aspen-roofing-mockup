@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspen Roofing Inc | Stone Coated Metal &amp; Impact Resistant Roofing in Fountain, CO (Concept)</title>
+<meta name="description" content="Concept homepage mockup for Aspen Roofing Inc, a locally owned residential roofing contractor serving Fountain and Colorado Springs, Colorado, since 1993.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0f9d58; --green-dark:#0b7a44; --green-soft:#e6f6ee; --charcoal:#2b2f33; --charcoal-2:#1f2326;
+    --slate:#4a5560; --paper:#ffffff; --tint:#f6f7f6; --ink:#23282c; --muted:#5d666d; --line:rgba(35,40,44,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Raleway',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.18;font-weight:700}
+  a{color:inherit}
+  svg{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .concept{background:#fff4cc;color:#5a4300;font-size:.82rem;font-weight:700;text-align:center;padding:7px 16px}
+  .topbar{background:#fff;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .topbar .tag{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);font-size:.76rem}
+  .topbar a{text-decoration:none;font-weight:700;color:var(--ink)}
+  header.site{position:sticky;top:0;z-index:20;background:var(--charcoal)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:46px;height:40px;display:grid;place-items:center;flex:none}
+  .brand strong{display:block;font-size:1.3rem;color:#fff;line-height:1.1;font-weight:800}
+  .brand strong span{color:#3fc27f}
+  .brand small{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#b9c0c5;font-weight:700}
+  .nav-links{display:flex;gap:24px;font-weight:700;font-size:.9rem}
+  .nav-links a{text-decoration:none;color:#e4e7e9}
+  .nav-links a:hover{color:#3fc27f}
+  .btn{white-space:nowrap;display:inline-block;padding:13px 22px;border-radius:4px;font-weight:800;text-decoration:none;font-size:.92rem;border:none;cursor:pointer;font-family:inherit;letter-spacing:.02em}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{background:var(--green-dark)}
+  .btn-outline{border:2px solid rgba(255,255,255,.75);color:#fff}
+  @media (max-width:880px){.nav-links{display:none}}
+
+  .hero{position:relative;background:var(--charcoal-2);color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;opacity:.55}
+  .hero-bg svg{width:100%;height:100%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,24,26,.92) 0%,rgba(20,24,26,.7) 55%,rgba(20,24,26,.35) 100%)}
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:96px 0 92px}
+  .eyebrow{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--green);padding:6px 14px;border-radius:3px;margin-bottom:20px}
+  .hero h1{font-size:clamp(2.2rem,4.6vw,3.5rem);margin-bottom:20px}
+  .hero p.lede{font-size:1.12rem;color:#e1e5e8;max-width:54ch;margin-bottom:30px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{background:#fff;color:var(--ink);border-radius:8px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);border-top:5px solid var(--green)}
+  .hero-card h3{font-size:1.3rem;margin-bottom:14px}
+  .hero-card ul{list-style:none}
+  .hero-card li{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem;font-weight:600}
+  .hero-card li::before{content:"✓";color:var(--green);font-weight:800}
+  .hero-card li:last-child{border-bottom:none}
+  @media (max-width:880px){.hero-grid{grid-template-columns:1fr;padding:60px 0}.hero-card{max-width:520px}}
+
+  .stats{background:var(--green);color:#fff}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .stats-grid div{padding:26px 12px}
+  .stats-grid div+div{border-left:1px solid rgba(255,255,255,.25)}
+  .stats .big{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700}
+  .stats .lbl{font-size:.86rem;opacity:.92;margin-top:2px}
+  @media (max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr)}.stats-grid div:nth-child(3){border-left:none}.stats-grid div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.25)}}
+
+  section{padding:84px 0}
+  .sec-head{max-width:700px;margin:0 auto 44px;text-align:center}
+  .kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dark);margin-bottom:10px}
+  .sec-head h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:14px}
+  .sec-head h2::after{content:"";display:block;width:70px;height:3px;background:var(--green);margin:16px auto 0}
+  .sec-head p{color:var(--muted)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px;transition:transform .15s,box-shadow .15s}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(35,40,44,.1)}
+  .svc .ico{width:48px;height:48px;border-radius:8px;background:var(--green-soft);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+  .svc h3{font-size:1.22rem;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.95rem}
+  @media (max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.svc-grid{grid-template-columns:1fr}}
+
+  .feature{background:var(--tint)}
+  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .feature h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:16px}
+  .feature p{color:#414a51;margin-bottom:14px}
+  .feature-art{border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(35,40,44,.15)}
+  .checks{list-style:none;margin-top:8px}
+  .checks li{padding:7px 0 7px 30px;position:relative;font-weight:600}
+  .checks li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+  @media (max-width:860px){.feature-grid{grid-template-columns:1fr}}
+
+  .claims{background:var(--charcoal);color:#e4e7e9}
+  .claims h2{color:#fff}
+  .claims .kicker{color:#3fc27f}
+  .claims-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .claims p{margin-bottom:14px;color:#cdd3d7}
+  .claims-list{list-style:none;counter-reset:c}
+  .claims-list li{counter-increment:c;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid rgba(255,255,255,.12);font-size:.95rem}
+  .claims-list li::before{content:counter(c);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+  @media (max-width:860px){.claims-grid{grid-template-columns:1fr}}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+  .about h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:16px}
+  .about p{color:#414a51;margin-bottom:14px}
+  .about-panel{background:var(--green-soft);border-radius:10px;padding:32px}
+  .about-panel h3{font-size:1.3rem;margin-bottom:14px}
+  .areas{display:flex;flex-wrap:wrap;gap:8px}
+  .areas span{background:#fff;border:1px solid #c9e8d7;border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:700;color:var(--green-dark)}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+  .contact{background:var(--tint);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .contact h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:12px}
+  .contact .intro{color:var(--muted);margin-bottom:10px}
+  .contact-list{list-style:none}
+  .contact-list li{padding:13px 0;border-bottom:1px solid var(--line)}
+  .contact-list small{display:block;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  .contact-list a,.contact-list span.v{font-size:1.08rem;font-weight:700;text-decoration:none}
+  .form-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px;box-shadow:0 16px 40px rgba(35,40,44,.06)}
+  .form-box h3{font-size:1.4rem;margin-bottom:6px}
+  .demo-note{font-size:.84rem;color:#7a5a00;background:#fff3cc;border-radius:6px;padding:8px 12px;margin-bottom:14px;font-weight:700}
+  .form-box label{display:block;font-size:.8rem;font-weight:800;color:var(--muted);margin:12px 0 5px}
+  .form-box input,.form-box select,.form-box textarea{width:100%;padding:11px 12px;border:1px solid #cfd5d8;border-radius:5px;font:inherit;font-size:.95rem;background:#fcfcfc}
+  .form-box textarea{min-height:90px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-box .btn{width:100%;margin-top:18px}
+  .form-msg{display:none;margin-top:12px;font-size:.9rem;color:var(--green-dark);font-weight:700}
+  @media (max-width:860px){.contact-grid{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+  footer{background:var(--charcoal-2);color:#aeb6bb;font-size:.88rem;padding:28px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:#e4e7e9}
+</style>
+</head>
+<body>
+<div class="concept">Concept homepage mockup prepared by Forsyth Web Design. This is a demo, not the official Aspen Roofing website.</div>
+<div class="topbar"><div class="wrap"><span class="tag">Integrity and professionalism above all</span><span>Call for a free estimate: <a href="tel:+17195962988">719-596-2988</a> · <a href="mailto:info@aspenroofs.com">info@aspenroofs.com</a></span></div></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="46" height="36" viewBox="0 0 46 36"><path d="M2 20 L23 4 L44 20" fill="none" stroke="#c9ced2" stroke-width="4" stroke-linejoin="round"/><path d="M9 20 L23 9 L37 20 V33 H9Z" fill="none" stroke="#c9ced2" stroke-width="2.5"/><path d="M23 16 L29 24 H17Z" fill="#2fb56f"/><rect x="21.5" y="24" width="3" height="6" fill="#8a5a33"/></svg></span><span><strong>Aspen <span>Roofing</span> Inc</strong><small>Fountain &amp; Colorado Springs, CO</small></span></a>
+    <nav class="nav-links"><a href="#services">Roofing Services</a><a href="#metal">Metal Roofing</a><a href="#claims">Insurance Claims</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-green" href="tel:+17195962988">Free Estimate</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb6c9"/><stop offset="1" stop-color="#d9d3c6"/></linearGradient></defs>
+      <rect width="1440" height="700" fill="url(#sky)"/>
+      <path d="M0 330 L160 210 L300 300 L470 150 L640 290 L820 170 L980 300 L1160 190 L1320 290 L1440 230 L1440 520 L0 520Z" fill="#5d6b62"/>
+      <path d="M0 400 L200 320 L420 400 L640 310 L880 410 L1100 330 L1300 400 L1440 350 L1440 560 L0 560Z" fill="#6f7560"/>
+      <g fill="#3f4a3a" opacity=".8"><path d="M120 560 l30 -120 l30 120z"/><path d="M230 560 l26 -100 l26 100z"/><path d="M1180 560 l30 -130 l30 130z"/><path d="M1300 560 l24 -90 l24 90z"/></g>
+      <rect y="520" width="1440" height="180" fill="#4b463d"/>
+      <path d="M520 520 L900 330 L1300 520Z" fill="#8e3b2a"/>
+      <g stroke="#6e2c1f" stroke-width="3" opacity=".7"><path d="M600 480 H1220 M660 450 H1160 M720 420 H1100 M780 390 H1040 M840 360 H980"/></g>
+      <rect x="560" y="520" width="700" height="120" fill="#b9ad9a"/>
+    </svg>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Fountain &amp; Colorado Springs, CO</span>
+      <h1>Stone coated metal and impact resistant roofing built for Colorado weather.</h1>
+      <p class="lede">Locally owned residential roofing since 1993. New roofs, replacements, and repairs that protect your home from hail, heavy snow, intense sun, and mountain winds.</p>
+      <div class="cta-row">
+        <a class="btn btn-green" href="#contact">Request a free estimate</a>
+        <a class="btn btn-outline" href="tel:+17195962988">Call 719-596-2988</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Why homeowners choose Aspen</h3>
+      <ul>
+        <li>Locally owned and operated since 1993</li>
+        <li>Licensed and insured</li>
+        <li>Five-year workmanship warranty</li>
+        <li>Help with storm damage insurance claims</li>
+        <li>Free, straightforward estimates</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div><div class="big">1993</div><div class="lbl">Serving El Paso &amp; Teller Counties</div></div>
+    <div><div class="big">30+ yrs</div><div class="lbl">Local roofing experience</div></div>
+    <div><div class="big">5-Year</div><div class="lbl">Workmanship warranty</div></div>
+    <div><div class="big">1–3 Days</div><div class="lbl">Typical roof replacement</div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Roofing services</div>
+      <h2>Residential roofing installation and repair</h2>
+      <p>From traditional asphalt to premium stone coated steel, we tailor each roof to your home's design, the local climate, and your budget.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="ico">🏠</div><h3>New Roof Installation</h3><p>New roof installations planned around your home's architecture and Colorado's weather.</p></div>
+      <div class="svc"><div class="ico">🔩</div><h3>Stone Coated Steel Roofs</h3><p>Stone coated metal shingles combine the traditional look of classic roofing with the rugged strength of steel.</p></div>
+      <div class="svc"><div class="ico">🛡️</div><h3>Impact Rated Roofs</h3><p>Impact resistant shingles engineered to stand up to hail, high winds, and flying debris.</p></div>
+      <div class="svc"><div class="ico">🔁</div><h3>Tear-Off Replacements</h3><p>Full tear-off replacements, with old materials removed and stray nails cleaned up when we're done.</p></div>
+      <div class="svc"><div class="ico">🧱</div><h3>Asphalt &amp; Dimensional Shingles</h3><p>Durable traditional asphalt and modern dimensional shingle options.</p></div>
+      <div class="svc"><div class="ico">🧰</div><h3>Roof Repair</h3><p>Repairs done with attention to every detail, shingle by shingle, plus help for on-the-spot emergencies.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="metal">
+  <div class="wrap feature-grid">
+    <div class="feature-art" aria-hidden="true">
+      <svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="560" height="400" fill="#cfdbe3"/>
+        <path d="M0 250 L120 170 L230 240 L360 140 L470 230 L560 180 L560 400 L0 400Z" fill="#7d8a7a"/>
+        <path d="M40 400 L280 150 L520 400Z" fill="#8e3b2a"/>
+        <g fill="#7a3122">
+          <path d="M80 360 H480 L470 372 H90Z"/><path d="M110 330 H450 L442 342 H118Z"/><path d="M140 300 H420 L412 312 H148Z"/><path d="M170 270 H390 L382 282 H178Z"/><path d="M200 240 H360 L352 252 H208Z"/><path d="M230 210 H330 L322 222 H238Z"/>
+        </g>
+        <g fill="#a34a36" opacity=".8"><circle cx="150" cy="350" r="2"/><circle cx="260" cy="320" r="2"/><circle cx="380" cy="345" r="2"/><circle cx="300" cy="285" r="2"/><circle cx="220" cy="290" r="2"/><circle cx="330" cy="255" r="2"/></g>
+        <rect x="262" y="120" width="36" height="40" fill="#6b6258"/>
+        <rect x="0" y="380" width="560" height="20" fill="#5a5347"/>
+      </svg>
+    </div>
+    <div>
+      <div class="kicker">Stone coated metal shingles</div>
+      <h2>The look of traditional roofing, the strength of steel</h2>
+      <p>Stone coated metal shingles combine the traditional, elegant look of standard roofing with the rugged resilience of steel, giving your home a durable shield against extreme weather for decades.</p>
+      <ul class="checks">
+        <li>Resistance to heavy snow, large hail, intense UV, and high winds</li>
+        <li>Lightweight, fire-resistant, and warp-proof</li>
+        <li>Available in wood shake, clay tile, slate, and architectural styles</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="claims" id="claims">
+  <div class="wrap claims-grid">
+    <div>
+      <div class="kicker">Insurance claims</div>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:16px">Storm damage? Start with a free inspection.</h2>
+      <p>Our team works with your insurance provider to help you receive fair compensation for necessary storm damage repairs, with detailed inspections, damage documentation, and clear estimates.</p>
+      <a class="btn btn-green" href="tel:+17195962988">Call 719-596-2988</a>
+    </div>
+    <ol class="claims-list">
+      <li>Make sure there is damage before calling your insurance company. Aspen Roofing offers free inspections and a written estimate if damage is found.</li>
+      <li>Know your deductible, and whether it's a flat amount or a percentage of the claim.</li>
+      <li>Find out if your policy pays replacement cost value (RCV) or actual cash value (ACV).</li>
+      <li>Ask whether your carrier offers discounts for Class 4 impact rated shingles.</li>
+      <li>If you file a claim, share the adjustment paperwork with your contractor.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="kicker">About us</div>
+      <h2>Locally owned, serving the Pikes Peak region since 1993</h2>
+      <p>Aspen Roofing is a locally owned and operated residential roofing company, founded by Steve and Karen Seder in 1993. Long-lasting relationships with customers have helped it become one of the most experienced contractors in the Colorado Springs area.</p>
+      <p>We're licensed and insured, and we pay attention to every detail, shingle by shingle. We are an active member of the El Paso County Roofing Contractors Association, and we work with trusted brands such as DECRA and Owens Corning.</p>
+    </div>
+    <div class="about-panel">
+      <h3>Service areas</h3>
+      <div class="areas"><span>Fountain</span><span>Colorado Springs</span><span>El Paso County</span><span>Teller County</span><span>Security</span><span>Widefield</span><span>Falcon</span><span>Black Forest</span><span>Monument</span><span>Woodland Park</span><span>Peyton</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="kicker">Contact</div>
+      <h2>Call for a free estimate</h2>
+      <p class="intro">Reach out by phone or send a request for a free, detailed estimate based on your home.</p>
+      <ul class="contact-list">
+        <li><small>Phone</small><a href="tel:+17195962988">719-596-2988</a> · <a href="tel:+17195741145">719-574-1145</a></li>
+        <li><small>Email</small><a href="mailto:info@aspenroofs.com">info@aspenroofs.com</a></li>
+        <li><small>Address</small><span class="v">5003 Halfmoon Dr, Colorado Springs, CO 80915</span></li>
+        <li><small>Hours</small><span class="v">Mon–Fri 8:30 AM–4:00 PM · Sat–Sun closed</span></li>
+      </ul>
+    </div>
+    <form class="form-box" id="quote" novalidate>
+      <h3>Request a free estimate</h3>
+      <div class="demo-note">Demo form for this concept mockup. Nothing you enter is sent or stored.</div>
+      <div class="row2">
+        <div><label for="n">Name</label><input id="n" name="name" type="text" autocomplete="off"></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="off"></div>
+      </div>
+      <label for="s">What do you need?</label>
+      <select id="s" name="service"><option>Roof replacement</option><option>Roof repair</option><option>Stone coated metal roof</option><option>Impact resistant shingles</option><option>Storm damage inspection</option></select>
+      <label for="m">Details</label>
+      <textarea id="m" name="message"></textarea>
+      <button class="btn btn-green" type="submit">Send request</button>
+      <div class="form-msg" id="msg" role="status">Thanks! This is a demo form, so your request was not sent. Please call 719-596-2988 instead.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Aspen Roofing Inc · Colorado Springs, CO</span>
+    <span>Concept mockup by <a href="https://forsythwebdesign.com">Forsyth Web Design</a>. Not the official Aspen Roofing website.</span>
+  </div>
+</footer>
+<script>
+  document.getElementById('quote').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('msg').style.display = 'block';
+  });
+<\/script>
+</body>
+</html>
